@@ -1,0 +1,63 @@
+<!--index.wxml-->
+<view class="container">
+  <!-- Hero Section -->
+  <view class="hero-card">
+    <view class="hero-decoration"></view>
+    
+    <view class="logo-area">
+      <text class="logo-icon">🧠</text>
+      <text class="logo-text">AlgoMind</text>
+    </view>
+    
+    <view class="title-area">
+      <text class="subtitle">信奥性格测试</text>
+      <text class="tagline">发现你的信奥性格</text>
+    </view>
+    
+    <view class="intro-area">
+      <text class="intro-text">你是破解者还是探险家？</text>
+      <text class="intro-text">15道题，3分钟</text>
+      <text class="intro-text accent-text">发现你的信奥性格！</text>
+    </view>
+    
+    <button class="start-btn" bindtap="onStartTest">开始测试 →</button>
+    
+    <view class="tips-area">
+      <text class="tips-text">无专业门槛 · 无需编程基础 · 中小学生适用</text>
+    </view>
+  </view>
+  
+  <!-- Feature Cards -->
+  <view class="feature-section">
+    <view class="feature-title">为什么需要这个测试？</view>
+    
+    <view class="feature-list">
+      <view class="feature-item">
+        <text class="feature-icon">📊</text>
+        <view class="feature-content">
+          <text class="feature-name">了解学习风格</text>
+          <text class="feature-desc">发现你是视觉型、听觉型还是动手型</text>
+        </view>
+      </view>
+      
+      <view class="feature-item">
+        <text class="feature-icon">🧩</text>
+        <view class="feature-content">
+          <text class="feature-name">认识思维特质</text>
+          <text class="feature-desc">了解你的逻辑思维和直觉思维特点</text>
+        </view>
+      </view>
+      
+      <view class="feature-item">
+        <text class="feature-icon">⚔️</text>
+        <view class="feature-content">
+          <text class="feature-name">优化竞赛策略</text>
+          <text class="feature-desc">找到最适合你的比赛节奏和策略</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  
+  <!-- 底部版权 -->
+  <view class="footer-credit">designed by 李磊 & AI</view>
+</view>

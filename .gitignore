@@ -1,0 +1,27 @@
+# 依赖
+node_modules/
+
+# CodeBuddy
+.codebuddy/
+
+# 小程序编译产物
+miniprogram_npm/
+QRCode/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+npm-debug.log*
+
+# 临时文件
+*.tmp
+*.cache
